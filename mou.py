@@ -1,0 +1,1 @@
+print("Dear Mohit,\n I'm eagerly waiting to give you a tight slap across your face. I want your cheek to turn the shade of a tomato.DOn't flirt with me\n Yours, dearly detested.")
